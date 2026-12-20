@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Assignment 3 – Warranty Management System
 
 ## Introduction
@@ -125,3 +126,8 @@ We followed an open-source collaboration workflow using:
 3. Making commits and pushing changes.
 4. Creating Pull Requests for review and merging.
 5. Maintaining the same project folder structure.
+=======
+# WAD-CS324
+
+<!-- description -->
+>>>>>>> bf39c8062ab7e61201f3660b6a6c2cda68ff127c
